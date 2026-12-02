@@ -36,7 +36,7 @@ if (QA_ENDPOINT) {
         answer.textContent = typeof result.answer === "string" ? result.answer : "No answer available.";
         for (const source of Array.isArray(result.sources) ? result.sources.slice(0, 3) : []) {
           const url = new URL(source.url);
-          if (url.origin !== "https://nosivadloa.github.io" || !url.pathname.startsWith("/Nosivad-Launcher/")) continue;
+          if (url.origin !== "https://nosivadloa.github.io" || !url.pathname.startsWith("/Nosivad-Wiki/")) continue;
           const li = document.createElement("li");
           const link = document.createElement("a");
           link.href = url.href;
