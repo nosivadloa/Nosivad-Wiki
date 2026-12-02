@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Interactive Map - Nosivad Wiki</title><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/live-reference.css"></head>
+<body><header class="site-header"><div class="header-inner"><div class="brand"><div class="brand-mark">N</div><div><h1>Nosivad Knowledge Base</h1><p>Interactive Map</p></div></div><div class="search"><input data-search placeholder="Search the wiki"></div></div></header><div class="search-results" data-search-results><div class="search-results-inner" data-search-list></div></div>
+<main class="layout"><aside class="sidebar"><nav class="nav-panel" aria-label="Knowledge Base categories"><h2>Browse Guides</h2>
+      <div class="nav-group"><h3>Start Here</h3><a data-nav href="index.html">Knowledge Base Home</a><a data-nav href="getting-started.html">Getting Started</a><a data-nav href="reference.html">Commands and Quick Reference</a></div>
+      <div class="nav-group"><h3>Character</h3><a data-nav href="adventurer-levels.html">Adventurer Progress</a><a data-nav href="skills-stats.html">Skills and Stats</a><a data-nav href="magic.html">Magic Schools and Spellbooks</a><a data-nav href="armory.html">Weapons and Abilities</a><a data-nav href="vocation-renown.html">Gathering and Crafting Progress</a></div>
+      <div class="nav-group"><h3>World and Adventure</h3><a data-nav href="rifts.html">Planar Rifts</a><a data-nav href="breach-gates.html">Rift Breach</a><a data-nav href="regional-events.html">Regional Events</a><a data-nav href="world-bosses.html">World Bosses</a><a data-nav href="creatures.html">Creatures and Enemies</a><a data-nav href="taming-pets.html">Taming and Pets</a><a data-nav href="shrines-lore.html">Shrines and Lore</a><a data-nav href="story-discovery.html">Story and Discovery</a><a data-nav href="bounties.html">Bounty Boards</a></div>
+      <div class="nav-group"><h3>Crafting and Community</h3><a data-nav href="professions-crafting.html">Professions and Crafting</a><a data-nav href="loot-relics.html">Loot and Relics</a><a data-nav href="housing-mounts.html">Housing, Storage and Mounts</a><a data-nav href="player-marketplace.html">Player Marketplace</a><a data-nav href="renown-bards.html">Renown and Bards</a></div>
+      <div class="nav-group"><h3>Game Reference</h3><a data-nav href="game-reference.html">Reference Library</a><a data-nav href="official-data.html">Full Official Data</a><a data-nav href="skills-reference.html">All Skills</a><a data-nav href="spell-reference.html">All Spells</a><a data-nav href="abilities-reference.html">Abilities</a><a data-nav href="crafting-reference.html">Crafting Recipes</a><a data-nav href="equipment-reference.html">Equipment</a><a data-nav href="items-reference.html">Items and Resources</a><a data-nav href="item-sources-reference.html">Item Sources</a><a data-nav href="enchanting-reference.html">Enchanting</a><a data-nav href="creatures-reference.html">Creature Catalog</a><a data-nav href="spawners-reference.html">Creature Spawns</a><a data-nav href="essences-reference.html">Essences</a><a data-nav href="quests-reference.html">Quests</a><a data-nav href="housing-reference.html">Housing Blueprints</a><a data-nav href="combat-reference.html">Combat Stats</a><a data-nav href="regions-reference.html">Regions and Maps</a></div><div class="nav-group"><h3>Shard News</h3><a data-nav href="recent-updates.html">Recent Changes</a><a data-nav href="roadmap.html">Roadmap</a></div>
+    </nav></aside>
+<section class="content"><article class="article">
+<h2>Interactive Map</h2>
+<p class="lead">Explore regional maps and look up landmarks using the in-game X and Z coordinates.</p>
+<div class="map-controls">
+  <div class="live-filters"><div class="filter-field"><label for="map-region">Region map</label><select id="map-region"></select></div></div>
+  <button type="button" class="button-link" id="map-out" aria-label="Zoom out">−</button>
+  <button type="button" class="button-link" id="map-in" aria-label="Zoom in">+</button>
+  <button type="button" class="button-link" id="map-reset">Reset</button>
+  <output id="map-zoom">100%</output>
+</div>
+<div class="map-viewport" id="map-viewport" tabindex="0" aria-label="Regional map. Use plus or minus to zoom and arrow keys to pan."><img src="assets/maps/newcelador.webp" alt="New Celador region map" draggable="false"></div>
+<p>Zoom in, then drag to move around the map.</p>
+<h3>New Celador landmarks</h3>
+<div class="live-filters"><div class="filter-field"><label for="landmark-area">Area</label><select id="landmark-area"><option value="">All areas</option></select></div><label>Find a landmark<input type="search" id="landmark-search" placeholder="Inn, bank, shrine…"></label></div>
+<p id="landmark-status" role="status">Loading landmarks…</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Landmark</th><th scope="col">Area</th><th scope="col">X</th><th scope="col">Z</th></tr></thead><tbody id="landmark-list"></tbody></table></div>
+</article></section></main><footer class="site-footer">Nosivad Wiki</footer><script src="assets/site.js"></script><script src="assets/interactive-map.js"></script></body></html>

@@ -36,7 +36,8 @@ const pages = [
   ["housing-reference.html","Housing Blueprints","House requirements and properties"],
   ["combat-reference.html","Combat Stats","Combat stats and effects"],
   ["regions-reference.html","Regions and Maps","Named regions and maps"],
-  ["official-data.html", "Full Official Data", "Search the complete official game data"],
+  ["official-data.html", "Live Gameplay Reference", "Search player-facing skills, spells, items, creatures, and NPCs"],
+  ["interactive-map.html", "Interactive Map", "Regional maps, towns, landmarks and coordinates"],
   ["item-sources-reference.html", "Item Sources", "Loot, merchants, gathering, and item sources"],
   ["enchanting-reference.html", "Enchanting", "Enchantments, materials, and effects"],
   ["spawners-reference.html", "Creature Spawns", "Creature spawn locations and regions"],
@@ -111,9 +112,18 @@ function setupNavigation() {
   const sidebar = document.querySelector(".sidebar");
   const nav = sidebar?.querySelector(".nav-panel");
   if (!nav) return;
+  const reference = nav.querySelector('[data-nav][href$="official-data.html"]');
+  if (reference) {
+    reference.textContent = "Live Gameplay Reference";
+    const map = document.createElement("a");
+    map.dataset.nav = "";
+    map.href = new URL("../interactive-map.html", SITE_SCRIPT_URL).href;
+    map.textContent = "Interactive Map";
+    reference.after(map);
+  }
   const current = currentFile();
   const active = Array.from(nav.querySelectorAll("[data-nav]"))
-    .find((link) => link.getAttribute("href") === current);
+    .find((link) => new URL(link.href).pathname.split("/").pop() === current);
   if (active) {
     active.classList.add("active");
     active.setAttribute("aria-current", "page");

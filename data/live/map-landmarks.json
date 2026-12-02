@@ -1,0 +1,1054 @@
+{
+  "maps": {
+    "New Celador": "newcelador.webp",
+    "Upper Plains": "UpperPlains.webp",
+    "Eastern Frontier": "EasternFrontier.webp",
+    "Southern Rim": "SouthernRim.webp",
+    "Southern Hills": "SouthernHills.webp",
+    "Black Forest": "BlackForest.webp",
+    "Frozen Tundra": "FrozenTundra.webp",
+    "Barren Lands": "BarrenLands.webp",
+    "Sewer Dungeon": "sewer_dungeon.webp",
+    "Catacombs": "Catacombs.webp",
+    "Contempt": "Contempt.webp",
+    "Corruption": "Corruption.webp",
+    "Deception": "Deception.webp",
+    "Founders": "Founders.webp",
+    "Monolith": "Monolith.webp",
+    "Ruin": "Ruin.webp"
+  },
+  "landmarks": [
+    {
+      "name": "Alchemist",
+      "area": "Asper",
+      "x": 1496.873,
+      "z": 1714.406
+    },
+    {
+      "name": "Asper",
+      "area": "Asper",
+      "x": 1548.9,
+      "z": 1711.9
+    },
+    {
+      "name": "Asper Graveyard",
+      "area": "Asper",
+      "x": 1676.43,
+      "z": 1838.739
+    },
+    {
+      "name": "Bank",
+      "area": "Asper",
+      "x": 1532.77,
+      "z": 1754.0
+    },
+    {
+      "name": "Bartender",
+      "area": "Asper",
+      "x": 1465.25,
+      "z": 1711.633
+    },
+    {
+      "name": "Blacksmith",
+      "area": "Asper",
+      "x": 1510.406,
+      "z": 1717.375
+    },
+    {
+      "name": "Carpenter",
+      "area": "Asper",
+      "x": 1565.029,
+      "z": 1742.166
+    },
+    {
+      "name": "Dispatchers",
+      "area": "Asper",
+      "x": 1466.878,
+      "z": 1721.13
+    },
+    {
+      "name": "General Store",
+      "area": "Asper",
+      "x": 1541.531,
+      "z": 1712.759
+    },
+    {
+      "name": "Scribe",
+      "area": "Asper",
+      "x": 1538.151,
+      "z": 1732.739
+    },
+    {
+      "name": "Tailor",
+      "area": "Asper",
+      "x": 1504.328,
+      "z": 1782.0
+    },
+    {
+      "name": "Tinkerer",
+      "area": "Asper",
+      "x": 1526.817,
+      "z": 1732.0
+    },
+    {
+      "name": "Alchemist",
+      "area": "Eldeir",
+      "x": 296.898,
+      "z": 905.15
+    },
+    {
+      "name": "Banker",
+      "area": "Eldeir",
+      "x": 260.85,
+      "z": 882.468
+    },
+    {
+      "name": "Blacksmith",
+      "area": "Eldeir",
+      "x": 261.5,
+      "z": 929.15
+    },
+    {
+      "name": "Carpenter",
+      "area": "Eldeir",
+      "x": 216.91,
+      "z": 934.58
+    },
+    {
+      "name": "Dispatcher",
+      "area": "Eldeir",
+      "x": 230.867,
+      "z": 858.109
+    },
+    {
+      "name": "Eldeir Graveyard",
+      "area": "Eldeir",
+      "x": 407.0,
+      "z": 980.0
+    },
+    {
+      "name": "Eldeir Village",
+      "area": "Eldeir",
+      "x": 291.0,
+      "z": 892.0
+    },
+    {
+      "name": "General Store",
+      "area": "Eldeir",
+      "x": 298.898,
+      "z": 880.7
+    },
+    {
+      "name": "Inn",
+      "area": "Eldeir",
+      "x": 233.35,
+      "z": 871.559
+    },
+    {
+      "name": "Scribe",
+      "area": "Eldeir",
+      "x": 307.118,
+      "z": 936.58
+    },
+    {
+      "name": "Sewer",
+      "area": "Eldeir",
+      "x": 247.559,
+      "z": 869.25
+    },
+    {
+      "name": "Tailor",
+      "area": "Eldeir",
+      "x": 287.898,
+      "z": 894.299
+    },
+    {
+      "name": "Tinkerer",
+      "area": "Eldeir",
+      "x": 306.299,
+      "z": 928.13
+    },
+    {
+      "name": "Banker",
+      "area": "Helm",
+      "x": 2759.17,
+      "z": 700.7
+    },
+    {
+      "name": "Blacksmith",
+      "area": "Helm",
+      "x": 2730.35,
+      "z": 751.349
+    },
+    {
+      "name": "Carpenter",
+      "area": "Helm",
+      "x": 2898.0,
+      "z": 829.0
+    },
+    {
+      "name": "Dispatcher",
+      "area": "Helm",
+      "x": 2774.399,
+      "z": 804.219
+    },
+    {
+      "name": "Fisherman",
+      "area": "Helm",
+      "x": 2845.0,
+      "z": 767.69
+    },
+    {
+      "name": "General Store",
+      "area": "Helm",
+      "x": 2770.9,
+      "z": 839.494
+    },
+    {
+      "name": "Helm",
+      "area": "Helm",
+      "x": 2812.76,
+      "z": 749.92
+    },
+    {
+      "name": "Helm Graveyard",
+      "area": "Helm",
+      "x": 2854.61,
+      "z": 1161.73
+    },
+    {
+      "name": "Inn",
+      "area": "Helm",
+      "x": 2796.29,
+      "z": 761.76
+    },
+    {
+      "name": "Sewer",
+      "area": "Helm",
+      "x": 2801.57,
+      "z": 736.6
+    },
+    {
+      "name": "Tailor",
+      "area": "Helm",
+      "x": 2855.0,
+      "z": 665.992
+    },
+    {
+      "name": "Tinkerer",
+      "area": "Helm",
+      "x": 2730.26,
+      "z": 704.546
+    },
+    {
+      "name": "Abandoned Shrine",
+      "area": "New Celador",
+      "x": 1456.41,
+      "z": 1170.65
+    },
+    {
+      "name": "Alchemist",
+      "area": "New Celador",
+      "x": 2188.7,
+      "z": -349.85
+    },
+    {
+      "name": "Alchemist",
+      "area": "New Celador",
+      "x": -2340.959,
+      "z": -840.479
+    },
+    {
+      "name": "Alchemist",
+      "area": "New Celador",
+      "x": -2788.6,
+      "z": -2230.0
+    },
+    {
+      "name": "Alchemist",
+      "area": "New Celador",
+      "x": -59.599,
+      "z": -1815.9
+    },
+    {
+      "name": "Architect",
+      "area": "New Celador",
+      "x": 555.0,
+      "z": -189.899
+    },
+    {
+      "name": "Architect",
+      "area": "New Celador",
+      "x": -22.7,
+      "z": -1823.43
+    },
+    {
+      "name": "Architect",
+      "area": "New Celador",
+      "x": -17.5,
+      "z": -1824.2
+    },
+    {
+      "name": "Asper Cave",
+      "area": "New Celador",
+      "x": 1594.9,
+      "z": 1815.098
+    },
+    {
+      "name": "Azura's Temple",
+      "area": "New Celador",
+      "x": 1338.4,
+      "z": 1939.79
+    },
+    {
+      "name": "Bandit Camp",
+      "area": "New Celador",
+      "x": 2379.0,
+      "z": 927.0
+    },
+    {
+      "name": "Bandit Camp",
+      "area": "New Celador",
+      "x": -258.45,
+      "z": 360.648
+    },
+    {
+      "name": "Bank",
+      "area": "New Celador",
+      "x": 2187.2,
+      "z": -393.01
+    },
+    {
+      "name": "Banker",
+      "area": "New Celador",
+      "x": -2303.76,
+      "z": -802.989
+    },
+    {
+      "name": "Banker",
+      "area": "New Celador",
+      "x": 520.919,
+      "z": -191.3
+    },
+    {
+      "name": "Banker",
+      "area": "New Celador",
+      "x": -2824.6,
+      "z": -2229.3
+    },
+    {
+      "name": "Barbarian Village",
+      "area": "New Celador",
+      "x": -47.0,
+      "z": 1710.098
+    },
+    {
+      "name": "Beetle Nest",
+      "area": "New Celador",
+      "x": -1819.0,
+      "z": -443.0
+    },
+    {
+      "name": "Belhaven",
+      "area": "New Celador",
+      "x": -42.4,
+      "z": -1830.0
+    },
+    {
+      "name": "Blacksmith",
+      "area": "New Celador",
+      "x": 2214.92,
+      "z": -390.6
+    },
+    {
+      "name": "Blacksmith",
+      "area": "New Celador",
+      "x": -2340.1,
+      "z": -853.27
+    },
+    {
+      "name": "Blacksmith",
+      "area": "New Celador",
+      "x": 527.359,
+      "z": -182.949
+    },
+    {
+      "name": "Blacksmith",
+      "area": "New Celador",
+      "x": -2718.979,
+      "z": -2248.148
+    },
+    {
+      "name": "Blacksmith",
+      "area": "New Celador",
+      "x": -28.7,
+      "z": -1804.199
+    },
+    {
+      "name": "Bootstrap Crevice",
+      "area": "New Celador",
+      "x": -1760.0,
+      "z": -2372.0
+    },
+    {
+      "name": "Breca Mines",
+      "area": "New Celador",
+      "x": 391.0,
+      "z": -1574.0
+    },
+    {
+      "name": "Carpenter",
+      "area": "New Celador",
+      "x": 2177.0,
+      "z": -326.75
+    },
+    {
+      "name": "Carpenter",
+      "area": "New Celador",
+      "x": -2329.199,
+      "z": -848.5
+    },
+    {
+      "name": "Carpenter",
+      "area": "New Celador",
+      "x": -2783.3,
+      "z": -2191.1
+    },
+    {
+      "name": "CrossRoads Gatekeeper",
+      "area": "New Celador",
+      "x": -659.158,
+      "z": -1604.38
+    },
+    {
+      "name": "Dark Web Wood",
+      "area": "New Celador",
+      "x": 568.656,
+      "z": 288.398
+    },
+    {
+      "name": "Denir Cave",
+      "area": "New Celador",
+      "x": 2135.0,
+      "z": 472.0
+    },
+    {
+      "name": "Destroyed Town",
+      "area": "New Celador",
+      "x": 1781.2,
+      "z": 973.24
+    },
+    {
+      "name": "Dispatcher",
+      "area": "New Celador",
+      "x": -2816.718,
+      "z": -2223.313
+    },
+    {
+      "name": "Dragon's Den",
+      "area": "New Celador",
+      "x": -2636.0,
+      "z": -728.0
+    },
+    {
+      "name": "Ents",
+      "area": "New Celador",
+      "x": 1306.0,
+      "z": 339.0
+    },
+    {
+      "name": "Everfrost Cavern",
+      "area": "New Celador",
+      "x": 307.6,
+      "z": 2289.0
+    },
+    {
+      "name": "Everfrost Chapel",
+      "area": "New Celador",
+      "x": 781.0,
+      "z": 2128.64
+    },
+    {
+      "name": "Excavator",
+      "area": "New Celador",
+      "x": -283.6,
+      "z": 1152.848
+    },
+    {
+      "name": "Fish Stall",
+      "area": "New Celador",
+      "x": -2806.5,
+      "z": -2269.688
+    },
+    {
+      "name": "Fisherman",
+      "area": "New Celador",
+      "x": -2809.0,
+      "z": -2286.0
+    },
+    {
+      "name": "Fisherman",
+      "area": "New Celador",
+      "x": -40.299,
+      "z": -1838.0
+    },
+    {
+      "name": "Fjollan Claw",
+      "area": "New Celador",
+      "x": 1864.4,
+      "z": 1786.56
+    },
+    {
+      "name": "Fremen Quarry",
+      "area": "New Celador",
+      "x": -335.0,
+      "z": 1167.0
+    },
+    {
+      "name": "Gatekeeper",
+      "area": "New Celador",
+      "x": 2452.4,
+      "z": 626.96
+    },
+    {
+      "name": "Gatekeeper",
+      "area": "New Celador",
+      "x": 1834.29,
+      "z": -367.46
+    },
+    {
+      "name": "Gatekeeper",
+      "area": "New Celador",
+      "x": -2109.82,
+      "z": -685.88
+    },
+    {
+      "name": "Gatekeeper",
+      "area": "New Celador",
+      "x": 256.42,
+      "z": 797.09
+    },
+    {
+      "name": "Gatekeeper",
+      "area": "New Celador",
+      "x": 987.53,
+      "z": -1278.489
+    },
+    {
+      "name": "Gatekeeper",
+      "area": "New Celador",
+      "x": 676.559,
+      "z": 2149.127
+    },
+    {
+      "name": "Gazer Isle",
+      "area": "New Celador",
+      "x": -1110.0,
+      "z": -1410.0
+    },
+    {
+      "name": "General Store",
+      "area": "New Celador",
+      "x": 2176.3,
+      "z": -383.1
+    },
+    {
+      "name": "General Store",
+      "area": "New Celador",
+      "x": -2287.199,
+      "z": -793.799
+    },
+    {
+      "name": "General Store",
+      "area": "New Celador",
+      "x": -2760.8,
+      "z": -2227.75
+    },
+    {
+      "name": "Giant Steppes",
+      "area": "New Celador",
+      "x": 1041.0,
+      "z": 717.0
+    },
+    {
+      "name": "Goblin Camp",
+      "area": "New Celador",
+      "x": -2442.0,
+      "z": -2239.0
+    },
+    {
+      "name": "Gold Coast Cave",
+      "area": "New Celador",
+      "x": -2788.0,
+      "z": 69.0
+    },
+    {
+      "name": "Grave Lake",
+      "area": "New Celador",
+      "x": 870.02,
+      "z": 2122.5
+    },
+    {
+      "name": "Great Tree",
+      "area": "New Celador",
+      "x": 2455.0,
+      "z": -889.0
+    },
+    {
+      "name": "Grim's Cavern",
+      "area": "New Celador",
+      "x": 892.0,
+      "z": 515.0
+    },
+    {
+      "name": "Halls of Contempt",
+      "area": "New Celador",
+      "x": 2979.42,
+      "z": -475.11
+    },
+    {
+      "name": "Halls of Corruption",
+      "area": "New Celador",
+      "x": 675.08,
+      "z": 598.429
+    },
+    {
+      "name": "Halls of Deception",
+      "area": "New Celador",
+      "x": -2600.6,
+      "z": -64.599
+    },
+    {
+      "name": "Halls of Ruin",
+      "area": "New Celador",
+      "x": -1175.4,
+      "z": -1738.3
+    },
+    {
+      "name": "Harpies",
+      "area": "New Celador",
+      "x": 2322.0,
+      "z": -1256.0
+    },
+    {
+      "name": "Harpy Nest",
+      "area": "New Celador",
+      "x": 1432.0,
+      "z": -533.0
+    },
+    {
+      "name": "Haunted Ruins",
+      "area": "New Celador",
+      "x": 52.401,
+      "z": 78.058
+    },
+    {
+      "name": "Helm Mine",
+      "area": "New Celador",
+      "x": 2682.39,
+      "z": 720.01
+    },
+    {
+      "name": "Iceshock Mine",
+      "area": "New Celador",
+      "x": 1855.28,
+      "z": 2214.04
+    },
+    {
+      "name": "Inn",
+      "area": "New Celador",
+      "x": 2176.3,
+      "z": -432.85
+    },
+    {
+      "name": "Inn",
+      "area": "New Celador",
+      "x": -2820.479,
+      "z": -2203.0
+    },
+    {
+      "name": "Iris Cave",
+      "area": "New Celador",
+      "x": -1176.0,
+      "z": -2100.0
+    },
+    {
+      "name": "Iron Peak Caverns East",
+      "area": "New Celador",
+      "x": 2926.0,
+      "z": 1343.0
+    },
+    {
+      "name": "Iron Peak Caverns West",
+      "area": "New Celador",
+      "x": 2657.0,
+      "z": 1215.0
+    },
+    {
+      "name": "Jhalir Cave",
+      "area": "New Celador",
+      "x": -1952.0,
+      "z": -1104.0
+    },
+    {
+      "name": "Kobold Camp",
+      "area": "New Celador",
+      "x": 466.438,
+      "z": 2033.63
+    },
+    {
+      "name": "Lake Everfrost",
+      "area": "New Celador",
+      "x": 1263.098,
+      "z": 2259.697
+    },
+    {
+      "name": "Lake Valdheim",
+      "area": "New Celador",
+      "x": -94.3,
+      "z": 2117.0
+    },
+    {
+      "name": "Lich Area",
+      "area": "New Celador",
+      "x": 2893.38,
+      "z": 112.26
+    },
+    {
+      "name": "Lich Ruins",
+      "area": "New Celador",
+      "x": 945.0,
+      "z": -2179.0
+    },
+    {
+      "name": "Lost Valdheim Cave",
+      "area": "New Celador",
+      "x": -449.06,
+      "z": 2081.833
+    },
+    {
+      "name": "Lumberjack",
+      "area": "New Celador",
+      "x": 1898.0,
+      "z": 39.0
+    },
+    {
+      "name": "Mahjo Lake",
+      "area": "New Celador",
+      "x": -2641.187,
+      "z": -1372.708
+    },
+    {
+      "name": "Mer Beach",
+      "area": "New Celador",
+      "x": 2200.18,
+      "z": 1362.32
+    },
+    {
+      "name": "Mount Aris Cave",
+      "area": "New Celador",
+      "x": 2530.0,
+      "z": 295.0
+    },
+    {
+      "name": "Mushroom Grove",
+      "area": "New Celador",
+      "x": 1718.0,
+      "z": -772.0
+    },
+    {
+      "name": "Oasis",
+      "area": "New Celador",
+      "x": -2280.0,
+      "z": -806.5
+    },
+    {
+      "name": "Oasis Graveyard",
+      "area": "New Celador",
+      "x": -2231.199,
+      "z": -859.609
+    },
+    {
+      "name": "Outpost",
+      "area": "New Celador",
+      "x": 2148.58,
+      "z": -440.32
+    },
+    {
+      "name": "Outpost Graveyard",
+      "area": "New Celador",
+      "x": 2079.0,
+      "z": -354.0
+    },
+    {
+      "name": "Pyros Graveyard",
+      "area": "New Celador",
+      "x": -2911.0,
+      "z": -2150.0
+    },
+    {
+      "name": "Pyros Landing",
+      "area": "New Celador",
+      "x": -2801.698,
+      "z": -2240.178
+    },
+    {
+      "name": "Pyros Landing Gatekeeper",
+      "area": "New Celador",
+      "x": -2649.33,
+      "z": -2078.1
+    },
+    {
+      "name": "Rebel Camp",
+      "area": "New Celador",
+      "x": -1423.0,
+      "z": -2200.0
+    },
+    {
+      "name": "Ruins of the Artificer",
+      "area": "New Celador",
+      "x": -1653.217,
+      "z": -864.7
+    },
+    {
+      "name": "Sewer",
+      "area": "New Celador",
+      "x": -2757.698,
+      "z": -2187.948
+    },
+    {
+      "name": "Ship Wreck",
+      "area": "New Celador",
+      "x": 1813.0,
+      "z": -1678.0
+    },
+    {
+      "name": "Spider Nest",
+      "area": "New Celador",
+      "x": 2908.0,
+      "z": -1173.0
+    },
+    {
+      "name": "Tailor",
+      "area": "New Celador",
+      "x": 2201.3,
+      "z": -340.36
+    },
+    {
+      "name": "Tailor",
+      "area": "New Celador",
+      "x": -2352.0,
+      "z": -833.71
+    },
+    {
+      "name": "Tailor",
+      "area": "New Celador",
+      "x": 532.0,
+      "z": -214.0
+    },
+    {
+      "name": "Tailor",
+      "area": "New Celador",
+      "x": -2714.0,
+      "z": -2278.0
+    },
+    {
+      "name": "The Ancient City",
+      "area": "New Celador",
+      "x": 1397.5,
+      "z": 2128.0
+    },
+    {
+      "name": "The Arena",
+      "area": "New Celador",
+      "x": 113.4,
+      "z": 832.7
+    },
+    {
+      "name": "The Coliseum",
+      "area": "New Celador",
+      "x": 1333.8,
+      "z": 2091.395
+    },
+    {
+      "name": "The Dead Gate",
+      "area": "New Celador",
+      "x": -80.624,
+      "z": 201.276
+    },
+    {
+      "name": "The Frozen Tundra",
+      "area": "New Celador",
+      "x": 1726.598,
+      "z": 1593.197
+    },
+    {
+      "name": "The Grotto",
+      "area": "New Celador",
+      "x": 1660.0,
+      "z": -2326.0
+    },
+    {
+      "name": "The Hotsprings",
+      "area": "New Celador",
+      "x": -263.398,
+      "z": 1875.9
+    },
+    {
+      "name": "The Monolith",
+      "area": "New Celador",
+      "x": 87.0,
+      "z": -1089.0
+    },
+    {
+      "name": "Tinkerer",
+      "area": "New Celador",
+      "x": 2199.6,
+      "z": -410.2
+    },
+    {
+      "name": "Tinkerer",
+      "area": "New Celador",
+      "x": -2277.5,
+      "z": -811.28
+    },
+    {
+      "name": "Tinkerer",
+      "area": "New Celador",
+      "x": -2687.1,
+      "z": -2248.0
+    },
+    {
+      "name": "Trinit",
+      "area": "New Celador",
+      "x": 545.098,
+      "z": -205.5
+    },
+    {
+      "name": "Valdheim Guard Outpost",
+      "area": "New Celador",
+      "x": -206.46,
+      "z": 2138.389
+    },
+    {
+      "name": "Valdheim Memorial",
+      "area": "New Celador",
+      "x": 1461.8,
+      "z": 1804.197
+    },
+    {
+      "name": "Valdheim Ruins",
+      "area": "New Celador",
+      "x": -261.47,
+      "z": 2216.708
+    },
+    {
+      "name": "Valus Cemetery",
+      "area": "New Celador",
+      "x": 201.0,
+      "z": -1332.0
+    },
+    {
+      "name": "Waterfall Cave",
+      "area": "New Celador",
+      "x": 167.0,
+      "z": -644.0
+    },
+    {
+      "name": "Wolves Den",
+      "area": "New Celador",
+      "x": -350.0,
+      "z": -959.0
+    },
+    {
+      "name": "Blacksmith",
+      "area": "ValdheimGuardOutpost",
+      "x": -224.289,
+      "z": 2127.822
+    },
+    {
+      "name": "Carpenter",
+      "area": "ValdheimGuardOutpost",
+      "x": -190.904,
+      "z": 2160.854
+    },
+    {
+      "name": "General Store",
+      "area": "ValdheimGuardOutpost",
+      "x": -207.472,
+      "z": 2146.3
+    },
+    {
+      "name": "Alchemist",
+      "area": "Valus",
+      "x": 820.65,
+      "z": -1167.599
+    },
+    {
+      "name": "Banker",
+      "area": "Valus",
+      "x": 788.45,
+      "z": -1152.3
+    },
+    {
+      "name": "Blacksmith",
+      "area": "Valus",
+      "x": 803.299,
+      "z": -1195.199
+    },
+    {
+      "name": "Carpenter",
+      "area": "Valus",
+      "x": 789.7,
+      "z": -1175.599
+    },
+    {
+      "name": "City of Valus",
+      "area": "Valus",
+      "x": 771.0,
+      "z": -1128.0
+    },
+    {
+      "name": "Dispatcher",
+      "area": "Valus",
+      "x": 800.533,
+      "z": -1117.463
+    },
+    {
+      "name": "General Store",
+      "area": "Valus",
+      "x": 884.0,
+      "z": -1143.0
+    },
+    {
+      "name": "Herbalist",
+      "area": "Valus",
+      "x": 914.46,
+      "z": -1164.0
+    },
+    {
+      "name": "Inn",
+      "area": "Valus",
+      "x": 877.599,
+      "z": -1110.069
+    },
+    {
+      "name": "Tailor",
+      "area": "Valus",
+      "x": 913.0,
+      "z": -1117.989
+    },
+    {
+      "name": "Tinkerer",
+      "area": "Valus",
+      "x": 881.299,
+      "z": -1163.199
+    },
+    {
+      "name": "Valus Graveyard",
+      "area": "Valus",
+      "x": 749.0,
+      "z": -1272.0
+    }
+  ]
+}

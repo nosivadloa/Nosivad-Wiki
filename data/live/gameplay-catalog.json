@@ -1,0 +1,3877 @@
+[
+  {
+    "kind": "Creature",
+    "name": "Abyss Serpent",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Abyssal Serpent",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Adolescent Harpy",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Alexia, Daughter of Alexis",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Alexis",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Alpha Warg",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Arcane Spark",
+    "description": "Creature type: Monolith."
+  },
+  {
+    "kind": "Creature",
+    "name": "Archfiend",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Arctic Bear",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ash Hound",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ash Imp",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ashen Bone Collector",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ashen Lich",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ashen Scribe",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ashen Wraith",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Azael, the Fallen Light",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Azura Devotee",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Azura High Priestess",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bandit",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bandit Deadeye",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bandit Duelist Captain",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bandit Enforcer",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bandit Leader",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bandit Scout",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bandit Valkyrie",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Banshee",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Barbarian Berserker Chieftain",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Barbarian Brute",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Barbarian Chieftain",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Barbarian Priestess",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Barbarian Wildman",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Barbarian Wildwoman",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Barkbound Warden",
+    "description": "Creature type: Ent."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bat",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Belgae Cleaver",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Belgae Houndmaster",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Belgae Hunter",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Belgae Mistweaver",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Belgae Mystic",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Belgae Raider",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Belgae Tracker",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Belgae Warmonger",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Belgae Warrior",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Blazing Gazer",
+    "description": "Creature type: Beholder."
+  },
+  {
+    "kind": "Creature",
+    "name": "Blood Demon",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Blood-Woken Stalker",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bloodstone Beetle",
+    "description": "Creature type: Insect."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bloodstone Gargoyle",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bloodwing",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bone Magi",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bonebound Reaver",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bound Skeleton Archer",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bound Skeleton Mage",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bound Skeleton Warrior",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "bound wandering demon",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Broodmother",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Burning Skull",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Bursting Glutton",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Chain Demon",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Champion of Azura",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Chaos Commander",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Chaos Demon Guard",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Chaos Hound",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Chaos Imp",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cinder Drake",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cinder Golem",
+    "description": "Creature type: Construct."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cinder Imp",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cinderking Vex",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Construct",
+    "description": "Creature type: Monolith."
+  },
+  {
+    "kind": "Creature",
+    "name": "Corpse-Fed Devourer",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Corrupted",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Corrupted Remnant",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Corrupted Sapling",
+    "description": "Creature type: Ent."
+  },
+  {
+    "kind": "Creature",
+    "name": "Corrupted Seed",
+    "description": "Creature type: Ent."
+  },
+  {
+    "kind": "Creature",
+    "name": "Court Hound",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Covener",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Coveness",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Crab",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Crimson Wraith Knight",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Crypt Dragon",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Crypt Stalker",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cultist Boss Lord",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cultist Guard",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cultist High Lord",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cultist Honor Guard",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cultist Lifebinder",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cultist Lord",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cultist Mage",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cultist Priest",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cultist Scout",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cultist Warrior",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cunning Gorgon",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cursed Coin Swarm",
+    "description": "Creature type: Construct."
+  },
+  {
+    "kind": "Creature",
+    "name": "Cursed Hoarder",
+    "description": "Creature type: Construct."
+  },
+  {
+    "kind": "Creature",
+    "name": "Dark Demon",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Dark Imp",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Dark Lord",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Dark Serpent",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Darken Nox",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Das Lux",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Das Oras",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Das Vul",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Death",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Death's Skeleton Mage",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Death's Skeleton Warrior",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Decessus",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Decrepit Ghoul",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Decrepit Skeleton",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Demon",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Demonic Executioner",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Devout Cultist Mage",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Devout Karvra Mage",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Diagodas",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Dire Bear",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Dire Wolf",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Doom",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Dorn Blackshield, the Iron Oath",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Draconic Spectre",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Dragon",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Drake",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Dread",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Dread Demon",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Echo-Sworn Coin Swarm",
+    "description": "Creature type: Construct."
+  },
+  {
+    "kind": "Creature",
+    "name": "Edras the Gravecaller",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ember Hound",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ember Imp",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Emberwing Wyvern",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Emperor Scorpion",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Enraged Dire Bear",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Enraged Dire Wolf",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Enraged Lich Servant",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Enraged Skeleton",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Enslaved Villager",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Enuas",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Exalos",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Fallen Gladiator",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Fallen Lantern Wisp",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Fallen Realm Veil Hexer",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Fel-Wraith Knight",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Feral Harpy",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Fire Scorpion",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Flamecaller",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Flaming Skull",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Fledgling Harpy",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Forest Walker",
+    "description": "Creature type: Ent."
+  },
+  {
+    "kind": "Creature",
+    "name": "Forest Watcher",
+    "description": "Creature type: Ent."
+  },
+  {
+    "kind": "Creature",
+    "name": "Forsaken Bonebound Reaver",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Fracture-Wing Drake",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Fractured Envoy",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Frozen Skeleton",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Gargantuan Beetle",
+    "description": "Creature type: Insect."
+  },
+  {
+    "kind": "Creature",
+    "name": "Gargoyle",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Gate Hound",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Gate-Sundered Hound",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Gavri",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Gazer",
+    "description": "Creature type: Beholder."
+  },
+  {
+    "kind": "Creature",
+    "name": "Gazer King",
+    "description": "Creature type: Beholder."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ghost",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ghoul",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Giant Bat",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Giant Beetle",
+    "description": "Creature type: Insect."
+  },
+  {
+    "kind": "Creature",
+    "name": "Giant Crab",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Giant Earthshaker",
+    "description": "Creature type: Giant."
+  },
+  {
+    "kind": "Creature",
+    "name": "Giant Lurker",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Giant Rat",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Giant Scorpion",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Gilded Beetle",
+    "description": "Creature type: Insect."
+  },
+  {
+    "kind": "Creature",
+    "name": "Gilded Mimic",
+    "description": "Creature type: Construct."
+  },
+  {
+    "kind": "Creature",
+    "name": "Glutton",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Goblin",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Goblin Bombardier Chief",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Goblin Bruiser",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Goblin Captain",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Goblin Hexer",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Goblin Shaman",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Goliath",
+    "description": "Creature type: Insect."
+  },
+  {
+    "kind": "Creature",
+    "name": "Gorgon",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Gorvath, the Corpse-Fed",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Graund",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Grave Spider",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "gravebound servant",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Greater Demon",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Greater Imp",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Greater Void Shadow",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Gutter Bat",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Half Gazer",
+    "description": "Creature type: Beholder."
+  },
+  {
+    "kind": "Creature",
+    "name": "Harpy",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Harpy Matriarch",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Hell Hound",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Hellborn Succubus",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Hellstorm Avatar",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Hellstorm Demon",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Hellstorm Gargoyle",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Hellweaver",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "High Void Necromancer",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Hobgoblin",
+    "description": "Creature type: Giant."
+  },
+  {
+    "kind": "Creature",
+    "name": "Hobgoblin Boss",
+    "description": "Creature type: Giant."
+  },
+  {
+    "kind": "Creature",
+    "name": "Hound of the Gate",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Houndmaster of the Court",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Hunter",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Hunter Crocodile",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Huntress",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Hydra",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ice Wyvern",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Icharis",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Imp",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Infernal Bloodstalker",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Infernal Captain",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Infernal Cerberus",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Infernal Demon",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Infernal Dragon",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Infernal Golem",
+    "description": "Creature type: Construct."
+  },
+  {
+    "kind": "Creature",
+    "name": "Infernal Hexer",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Infernal Hoard Guardian",
+    "description": "Creature type: Construct."
+  },
+  {
+    "kind": "Creature",
+    "name": "Infernal Hound",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Infernal Necromancer",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Infernal Stormeye",
+    "description": "Creature type: Beholder."
+  },
+  {
+    "kind": "Creature",
+    "name": "Infernal Warden",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Inflamed Imp",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Karvra Bloodguard",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Karvra Brood Mother",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Karvra Hatchling",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Karvra Scale Priest",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Karvra Warlord",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Keep Master Ebrew",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "King Rhutkis",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Knight Wraith",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Kobold",
+    "description": "Creature type: Kobold."
+  },
+  {
+    "kind": "Creature",
+    "name": "Kobold Ambush Chieftain",
+    "description": "Creature type: Kobold."
+  },
+  {
+    "kind": "Creature",
+    "name": "Kobold Chieftain",
+    "description": "Creature type: Kobold."
+  },
+  {
+    "kind": "Creature",
+    "name": "Kobold Hunter",
+    "description": "Creature type: Kobold."
+  },
+  {
+    "kind": "Creature",
+    "name": "Kobold Shaman",
+    "description": "Creature type: Kobold."
+  },
+  {
+    "kind": "Creature",
+    "name": "Large Spider",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lesser Imp",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lich",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lich Lord",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lizardman",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lizardman Archer",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lizardman Brute",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lizardman General",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lizardman Mage",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lizardman Warrior",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lord Barkas",
+    "description": "Creature type: Ent."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lord Caelan, the Royal Huntsman",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lord Darken",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lord Lycaon",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lord of Chains",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lost Soul",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lost Spirit",
+    "description": "Creature type: Spirit."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lucan Vale, the Exiled Duelist",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Lurker",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Malrec the Ashen Exile",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Mammon's Debt Collector",
+    "description": "Creature type: Construct."
+  },
+  {
+    "kind": "Creature",
+    "name": "Mammon's Gilded Warden",
+    "description": "Creature type: Construct."
+  },
+  {
+    "kind": "Creature",
+    "name": "Mature Wyvern",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Medeina",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Miasmaw, the Blighted",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Misha",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Molten Golem",
+    "description": "Creature type: Construct."
+  },
+  {
+    "kind": "Creature",
+    "name": "Morrow, the Plague Doctor",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Mummy",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Necromancer",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Nhalis, the Veiled Arcanist",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Obsidian Colossus",
+    "description": "Creature type: Construct."
+  },
+  {
+    "kind": "Creature",
+    "name": "Obsidian Gargoyle",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ogre",
+    "description": "Creature type: Giant."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ogre Brute",
+    "description": "Creature type: Giant."
+  },
+  {
+    "kind": "Creature",
+    "name": "Old Karvra Scout",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Old Karvra Warrior",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Orc Blademaster",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Orc Blademaster Mirror",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Orc Bloodaxe Lord",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Orc Bloodguard",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Orc Spiritcaller",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ork",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ork Lord",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ork Ravager",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ork Shaman",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ork Thrower",
+    "description": "Creature type: Ork."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ornery Huntress",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Overfed Drone",
+    "description": "Creature type: Insect."
+  },
+  {
+    "kind": "Creature",
+    "name": "Pirate",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Pirate Boarding Captain",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Pirate Marksman",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "PirateBoss",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "plague beetle",
+    "description": "Creature type: Insect."
+  },
+  {
+    "kind": "Creature",
+    "name": "Plains Giant",
+    "description": "Creature type: Giant."
+  },
+  {
+    "kind": "Creature",
+    "name": "Plump Glutton",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Plump Maggot",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rabid Bear",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rabid Wolf",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rebel",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rebel Captain",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rebel Commander",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rebel General",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rebel High General",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rebel Mage",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rebel Sentinel",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rebel Sharpshooter",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rebel Warcaster",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Revenant Drake",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rift Demon",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rift Gazer",
+    "description": "Creature type: Beholder."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rift Screecher",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rift Screecher of the Fallen Realm",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rift Summoner",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rift-Eyed Watcher",
+    "description": "Creature type: Beholder."
+  },
+  {
+    "kind": "Creature",
+    "name": "Rift-Fanged Hound",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Riftward Sentinel",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ritual Guardian",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "royal hunting wolf",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ruins Wraith",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Scaled Drake",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Scaled Lizardman",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Scorched Beetle",
+    "description": "Creature type: Insect."
+  },
+  {
+    "kind": "Creature",
+    "name": "Screaming Skull",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Sentry Gargoyle",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ser Alaric, the Fallen Templar",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ser Caldris, the Forsworn",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Sewer Broodlord",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Sewer Lurker",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Sewer Rat",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Sewer Spider",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Shade Voss, the Unseen Knife",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Shardback Golem",
+    "description": "Creature type: Construct."
+  },
+  {
+    "kind": "Creature",
+    "name": "Shrine Guardian",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Silk Mother Spider",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Silk Worm",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Skeleton",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Skeleton Archer",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Skeleton Guard",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Skeleton Reaper",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Skeleton Warrior",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Skeleton Watcher",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Snake",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Soul Binder",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Soul Gazer",
+    "description": "Creature type: Beholder."
+  },
+  {
+    "kind": "Creature",
+    "name": "Soul Lantern",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Soul Reaper",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Soul-Eater Cerberus",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Soul-Riven Skull",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Soul-Starved Hound",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Soul-Thief Imp",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Soulbound Golem",
+    "description": "Creature type: Construct."
+  },
+  {
+    "kind": "Creature",
+    "name": "Soulglass Gazer",
+    "description": "Creature type: Beholder."
+  },
+  {
+    "kind": "Creature",
+    "name": "Spectral Gladiator",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Spider",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Spider Boss",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Spiderling",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Stone Harpy",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Storm Conduit",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Stormborn Iris",
+    "description": "Creature type: Beholder."
+  },
+  {
+    "kind": "Creature",
+    "name": "Stormscale, the Bound",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Summoned Chaos Imp",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Thanos of the Depths",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Thawed Beetle",
+    "description": "Creature type: Insect."
+  },
+  {
+    "kind": "Creature",
+    "name": "Thawed Drone",
+    "description": "Creature type: Insect."
+  },
+  {
+    "kind": "Creature",
+    "name": "The Gorged",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "The Great Turkey",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Tormented Knight",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Tree Lord",
+    "description": "Creature type: Ent."
+  },
+  {
+    "kind": "Creature",
+    "name": "Tree Lordling",
+    "description": "Creature type: Ent."
+  },
+  {
+    "kind": "Creature",
+    "name": "Troll",
+    "description": "Creature type: Giant."
+  },
+  {
+    "kind": "Creature",
+    "name": "Unstable Construct",
+    "description": "Creature type: Monolith."
+  },
+  {
+    "kind": "Creature",
+    "name": "Vaelthros, the Bound Tempest",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Valus Cemetary Skeleton Captain",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Valus Cemetary Zombie Captain",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Vazguhn the Ancient",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Veil-Scoured Wraith",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Veilborn Hexer",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Veilborn Tempest",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Veiled Image",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Veilweaver",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Venomous Beetle",
+    "description": "Creature type: Insect."
+  },
+  {
+    "kind": "Creature",
+    "name": "Vespera, the Willbinder",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Veteran Cultist Warrior",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Veyl the Wandering Warlock",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Vharok, Hound of the Inferno",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Vile Spider",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Viper",
+    "description": "Creature type: Reptile."
+  },
+  {
+    "kind": "Creature",
+    "name": "Void Apprentice",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Void Captain",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Void Channeler",
+    "description": "Creature type: Void."
+  },
+  {
+    "kind": "Creature",
+    "name": "Void Executioner",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Void Guardian",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Void Mage",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Void Marksman",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Void Ogre",
+    "description": "Creature type: Giant."
+  },
+  {
+    "kind": "Creature",
+    "name": "Void Shadow",
+    "description": "Creature type: Elemental."
+  },
+  {
+    "kind": "Creature",
+    "name": "Void Skull",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Void Worshiper",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Volatile Corpse",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Vox Maros",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Vox Oras",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Wailing Dead",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Warg",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Warg",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Watcher",
+    "description": "Creature type: Monolith."
+  },
+  {
+    "kind": "Creature",
+    "name": "Watcher of the Inferno",
+    "description": "Creature type: Beholder."
+  },
+  {
+    "kind": "Creature",
+    "name": "Weak Sewer Rat",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Wendigo",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Werecrab",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Werewolf",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Wild Harpy",
+    "description": "Creature type: Demon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Willful Rat",
+    "description": "Creature type: Animal."
+  },
+  {
+    "kind": "Creature",
+    "name": "Witch",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Woodland Dragon",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Wraith",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Wraith Lord",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Wretch",
+    "description": "Creature type: Giant."
+  },
+  {
+    "kind": "Creature",
+    "name": "Wyvern",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Creature",
+    "name": "Xal'ith, the Cinder Broodmother",
+    "description": "Creature type: Arachnid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Yelgi Venmea",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Ysara the Beast-Binder",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Yurn Venmea",
+    "description": "Creature type: Humanoid."
+  },
+  {
+    "kind": "Creature",
+    "name": "Zombie",
+    "description": "Creature type: Undead."
+  },
+  {
+    "kind": "Creature",
+    "name": "Zombie Dragon",
+    "description": "Creature type: Dragon."
+  },
+  {
+    "kind": "Item",
+    "name": "Ancient Bear Claw",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Ancient Bear Fang",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Ancient Ginseng",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Ancient Scroll",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Anthracite",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Arcane Scroll",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Ash",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Ash Boards",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Barrel Fish",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Bat Ear",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Bear Claw",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Beast Blood",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Beast Eye",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Beast Leather",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Beast Leather Hide",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Beast Leather Scraps",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Blightwood",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Blightwood Boards",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Blood",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Blood Ore",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Bolt of Cloth",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Bolt of Plant Fabric",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Bolt of Quilted Cloth",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Bolt of Quilted Fabric",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Bolt of Silk Cloth",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Bolt of Wild Silk Cloth",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Bone Marrow",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Bones",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Brick",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Brute Leather Hide",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Brute Leather Scraps",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Cactus",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Campaign Ledger",
+    "description": "Carry any copy in your backpack while enlisted to form groups, read War Notices and review The Oath."
+  },
+  {
+    "kind": "Item",
+    "name": "Campaign Writ",
+    "description": "Tradable and lootable. Possession does not enlist you. Inspect the fixed objective, reward, deadline and ownership rules before activation."
+  },
+  {
+    "kind": "Item",
+    "name": "Camping Kit",
+    "description": "Use from your backpack to rest twice as fast."
+  },
+  {
+    "kind": "Item",
+    "name": "Chaos Resonance Shard",
+    "description": "Distance fades before its whispers, carrying word of battle from New Celador's chaotic lands. Works while stored. Use this shard to unattune."
+  },
+  {
+    "kind": "Item",
+    "name": "Charged Storm Lens",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Charged Storm Lens Fragment",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Cloth Scraps",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Coal",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Cobalt",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Cobalt Ore",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Cochineal Extract",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Cooked Animal Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Copper",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Copper Ore",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Corpse-Fed Sinew",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Corpse-Fed Sinew Fragment",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Cotton",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Crystalline Shard",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Cursed Bones",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Deathly Miasma",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Decrepid Eye",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Demon Blood",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Dire Wolf Fang",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Dragon Claw",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Dragon Fang",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Drake Scale",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Enamel",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Ether",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Ethereal Bones",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Eye",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Fabled Beast Leather",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Fabled Beast Leather Hide",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Fabled Beast Leather Scraps",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Fabric",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Fallen Pinion",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Feather",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Fibers",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Field Repair Kit I",
+    "description": "Restores up to 10% maximum durability per use, to a maximum of 40%. No Blacksmithing requirement to use."
+  },
+  {
+    "kind": "Item",
+    "name": "Field Repair Kit II",
+    "description": "Restores up to 15% maximum durability per use, to a maximum of 55%. No Blacksmithing requirement to use."
+  },
+  {
+    "kind": "Item",
+    "name": "Field Repair Kit III",
+    "description": "Restores up to 20% maximum durability per use, to a maximum of 70%. No Blacksmithing requirement to use."
+  },
+  {
+    "kind": "Item",
+    "name": "Field Repair Kit IV",
+    "description": "Restores up to 25% maximum durability per use, to a maximum of 85%. No Blacksmithing requirement to use."
+  },
+  {
+    "kind": "Item",
+    "name": "Field Repair Kit V",
+    "description": "Restores up to 30% maximum durability per use, to a maximum of 100%. No Blacksmithing requirement to use."
+  },
+  {
+    "kind": "Item",
+    "name": "Fine Resin",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Fine Scroll",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Fine Thread",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Fish Scale",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Fluffy Cotton",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Four Eyed Salar",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Fragrant Mushrooms",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Frayed Scroll",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Fruit Of Life",
+    "description": "Use Harvest to interact with this item."
+  },
+  {
+    "kind": "Item",
+    "name": "Gateman's Mallet",
+    "description": "Use to repair a damaged keep door. Consumes 5 Blightwood Boards."
+  },
+  {
+    "kind": "Item",
+    "name": "Giant Mushrooms",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Gilded Infernal Core",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Gilded Infernal Core Fragment",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Gilded Leather",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Ginseng",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Gleaming Metal Scraps",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Gold",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Gold Ore",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Golden Aether Fish",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Golden Silk",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Golden Tree Bark",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Gossamer Silk",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Gourmet Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Grave Dust",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Happy Jack O'Lantern",
+    "description": "Use Harvest to interact with this item."
+  },
+  {
+    "kind": "Item",
+    "name": "Herbal Moss",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Human Flesh",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Human Skull",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Imp Hide",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Infernal Hound Fang",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Infernal Hound Fang Fragment",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Iron",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Iron Ore",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Jack O'Lantern",
+    "description": "Use Harvest to interact with this item."
+  },
+  {
+    "kind": "Item",
+    "name": "Kindling",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Leather",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Leather Hide",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Leather Scraps",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Lemon Grass",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Lemon Grass Shoot",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Magical Essence",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Metal Scraps",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Miasma",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Militia Talent",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Moss",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Mushrooms",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Mystery Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Nectar",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Nosivad's First Halloween - Founder's Lantern",
+    "description": "Nosivad's first Halloween, 2026. The first flame is never forgotten."
+  },
+  {
+    "kind": "Item",
+    "name": "Noxious Poison Mushrooms",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Obsidian",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Obsidian Ore",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Ogre Tooth",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Ogre Warplate Rivets",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Olive Oil",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Pit Viper Skin",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Platinum",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Platinum Ore",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Plauge Rat Ear",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Poison Mushrooms",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Pumpkin",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Purple Spider Eye",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Quilted Cloth Scraps",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Rabbit Foot",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Rat Ear",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Animal Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Barrel Fish Fillet",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Bear Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Chicken Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Coyote Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Crocodile Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Deer Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Dragon Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Fish Fillet",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Four Eyed Salar Fish Fillet",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Fox Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Golden Aether-Fish Fillet",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Horse Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Rabbit Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Rat Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Razor-Fish Fillet",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Spotted Tero Fish Fillet",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Tero Fish Fillet",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Turkey Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Raw Wolf Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Razor Fish",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Resin",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Rift",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Rift Ore",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Rift Shard",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Royal Silk Fabric",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Royal Silk Scraps",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Sacred Cactus",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Sacred Cactus Extract",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Sacred Dew Flower Extract",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Sad Jack O'Lantern",
+    "description": "Use Harvest to interact with this item."
+  },
+  {
+    "kind": "Item",
+    "name": "Salt",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Sand",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Shadow",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Shadow Ore",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Sickly Eye",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Silk",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Silk Scraps",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Silk-Wrapped Spoils",
+    "description": "Use Open to interact with this item."
+  },
+  {
+    "kind": "Item",
+    "name": "Silver",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Silver Ore",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Snake Skin",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Soul Fragment",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Spectral Bones",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Spider Egg",
+    "description": "Use Use to interact with this item."
+  },
+  {
+    "kind": "Item",
+    "name": "Spider Eye",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Spirited Lemon Grass",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Spotted Tero Fish",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Steel",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Steel Ore",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Stone",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Stringy Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Surprised Jack O'Lantern",
+    "description": "Use Harvest to interact with this item."
+  },
+  {
+    "kind": "Item",
+    "name": "Tamer's Grimoire",
+    "description": "Stores controlled pets. Binds to one character on first use."
+  },
+  {
+    "kind": "Item",
+    "name": "Tender Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Tero Fish",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Tough Meat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Toxic Bones",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Toxic Saliva",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Trap Frame",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Turkey Feather",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Vampire Blood",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Venom",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Vile Blood",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Vile Leather",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Vile Leather Hide",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Wayun Relic",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "WereBat Blood",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Wheat",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Wild Feather",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Wine",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Wolf Fang",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Wood",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Wood Boards",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Worm Extract",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Wraithbound Steel",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "Item",
+    "name": "Wraithbound Steel Fragment",
+    "description": "Crafting resource."
+  },
+  {
+    "kind": "NPC",
+    "name": "A Departed Watchman",
+    "description": "The Hollow Lanterns"
+  },
+  {
+    "kind": "NPC",
+    "name": "Aldren Thornweave",
+    "description": "Verdancy Trainer"
+  },
+  {
+    "kind": "NPC",
+    "name": "Alliance Quartermaster",
+    "description": "Alliance Enlistment"
+  },
+  {
+    "kind": "NPC",
+    "name": "Asper Inn Bard",
+    "description": "Asper Inn Bard"
+  },
+  {
+    "kind": "NPC",
+    "name": "Aurelia Voss",
+    "description": "Chancellor of Valus"
+  },
+  {
+    "kind": "NPC",
+    "name": "Barren Oasis Inn Bard",
+    "description": "Barren Oasis Inn Bard"
+  },
+  {
+    "kind": "NPC",
+    "name": "Belhaven Inn Bard",
+    "description": "Belhaven Inn Bard"
+  },
+  {
+    "kind": "NPC",
+    "name": "Black Forest Inn Bard",
+    "description": "Black Forest Inn Bard"
+  },
+  {
+    "kind": "NPC",
+    "name": "Blackquill",
+    "description": "Infernal Notary"
+  },
+  {
+    "kind": "NPC",
+    "name": "Broderick",
+    "description": "Ancient Scribe"
+  },
+  {
+    "kind": "NPC",
+    "name": "Caldra Ashmantle",
+    "description": "Evocation Trainer"
+  },
+  {
+    "kind": "NPC",
+    "name": "Darius",
+    "description": "League of Dungeoneers"
+  },
+  {
+    "kind": "NPC",
+    "name": "Eldeir Inn Bard",
+    "description": "Eldeir Inn Bard"
+  },
+  {
+    "kind": "NPC",
+    "name": "Elowen Thorn",
+    "description": "Warden of Black Forest"
+  },
+  {
+    "kind": "NPC",
+    "name": "Essence Converter",
+    "description": "Master Essence Converter"
+  },
+  {
+    "kind": "NPC",
+    "name": "Gravekeeper",
+    "description": "Gravekeeper"
+  },
+  {
+    "kind": "NPC",
+    "name": "Halloween Festival Keeper",
+    "description": "Nosivad's First Halloween"
+  },
+  {
+    "kind": "NPC",
+    "name": "Helm Inn Bard",
+    "description": "Helm Inn Bard"
+  },
+  {
+    "kind": "NPC",
+    "name": "Lantern Keeper",
+    "description": "The Hollow Lanterns"
+  },
+  {
+    "kind": "NPC",
+    "name": "Mira Vale, Eldeir Pathfinder",
+    "description": "Nosivad Guide"
+  },
+  {
+    "kind": "NPC",
+    "name": "Mordain, Keeper of the Last Rites",
+    "description": "Necromancer Trainer"
+  },
+  {
+    "kind": "NPC",
+    "name": "Orien Vell",
+    "description": "Conjuration Trainer"
+  },
+  {
+    "kind": "NPC",
+    "name": "Orrin Vell",
+    "description": "Gem Specialist"
+  },
+  {
+    "kind": "NPC",
+    "name": "Palido Domingo",
+    "description": "the Inn Bard"
+  },
+  {
+    "kind": "NPC",
+    "name": "Pip Merrymarch",
+    "description": "Wandering Bard"
+  },
+  {
+    "kind": "NPC",
+    "name": "Pyros Landing Inn Bard",
+    "description": "Pyros Landing Inn Bard"
+  },
+  {
+    "kind": "NPC",
+    "name": "Quartermaster Elian",
+    "description": "Stoneway Quartermaster"
+  },
+  {
+    "kind": "NPC",
+    "name": "Regional Leader",
+    "description": "Regional Renown Leader"
+  },
+  {
+    "kind": "NPC",
+    "name": "Regional Market Steward",
+    "description": "Regional Market Steward"
+  },
+  {
+    "kind": "NPC",
+    "name": "Salem",
+    "description": "League of Dungeoneers"
+  },
+  {
+    "kind": "NPC",
+    "name": "Samira Qadir",
+    "description": "Waterkeeper of Barren Oasis"
+  },
+  {
+    "kind": "NPC",
+    "name": "Selene Vale, Appearance Stylist",
+    "description": "Stylist"
+  },
+  {
+    "kind": "NPC",
+    "name": "Ser Aveline",
+    "description": "Warden of the Dawn"
+  },
+  {
+    "kind": "NPC",
+    "name": "Ser Kael Vey",
+    "description": "Warding Trainer"
+  },
+  {
+    "kind": "NPC",
+    "name": "Stable Hand",
+    "description": "Stable Master"
+  },
+  {
+    "kind": "NPC",
+    "name": "The Ashen Transmuter",
+    "description": "Rune Converter"
+  },
+  {
+    "kind": "NPC",
+    "name": "The Inn Bard",
+    "description": "Inn Bard"
+  },
+  {
+    "kind": "NPC",
+    "name": "Valus Inn Bard",
+    "description": "Valus Inn Bard"
+  },
+  {
+    "kind": "NPC",
+    "name": "Wandering Merchant",
+    "description": "Essence Trader"
+  },
+  {
+    "kind": "NPC",
+    "name": "Warden Elara Hale",
+    "description": "Warden of Dusthaven Watch"
+  },
+  {
+    "kind": "NPC",
+    "name": "Ysolde",
+    "description": "the Moonwatcher"
+  },
+  {
+    "kind": "NPC",
+    "name": "Zenobia Valcaris",
+    "description": "Mistress of the Menagerie"
+  },
+  {
+    "kind": "Skill",
+    "name": "Alchemy",
+    "description": "Brews cure, healing, mana and stamina potions in three strengths. At 75 you can brew Mending potions and Unstable Concoctions, and at 90 Summon Mount potions. Soul stones that store skills unlock at 50, 70 and 90."
+  },
+  {
+    "kind": "Skill",
+    "name": "Animal Lore",
+    "description": "With Animal Taming, decides which pets you can control; controllable pets always obey. Soothe improves taming. Animal Lore takes Vigor's place when you bandage pets, and strengthens pet abilities. At 80, with 80 Healing, bandages can bring fallen pets back to life. Study Creature reveals more of a creature as Animal Lore rises."
+  },
+  {
+    "kind": "Skill",
+    "name": "Animal Taming",
+    "description": "Tame wild creatures with a crook. Wounding, food, Soothe and the taming game improve your visible chance. Controllable pets always obey. Collect species in your Bestiary."
+  },
+  {
+    "kind": "Skill",
+    "name": "Archery",
+    "description": "Improves your accuracy with bows, and your evasion while holding one. Bow damage hits cloth and unarmored targets harder; heavy armor and shields resist it."
+  },
+  {
+    "kind": "Skill",
+    "name": "Barding",
+    "description": "Calms a creature, or turns it on another, with music; your skill is tested against the creature's difficulty. Needs an instrument. Players, pets and bosses can't be swayed."
+  },
+  {
+    "kind": "Skill",
+    "name": "Bashing",
+    "description": "Improves your accuracy with maces, hammers, mauls and quarterstaves, and your evasion while wielding them. Bashing damage hits heavy armor harder, and light armor resists it."
+  },
+  {
+    "kind": "Skill",
+    "name": "Beastmastery",
+    "description": "Makes your pets hit harder when their target is within 30 of you: half damage at 0 skill, normal at 50 and 150% at 100. Also strengthens pet abilities."
+  },
+  {
+    "kind": "Skill",
+    "name": "Blacksmithing",
+    "description": "Smelts ore into ingots and forges metal weapons, armor, tools, trap kits and, at 75, anvils, forges and stoves. Higher skill rolls better attack and armor bonuses. Rarer metals need more skill but add durability and enchant capacity."
+  },
+  {
+    "kind": "Skill",
+    "name": "Blocking",
+    "description": "With a shield equipped, gives a chance to block physical attacks and arrows, about 30% at 100. A block adds the shield's armor to your defense against that hit. Magic can't be blocked."
+  },
+  {
+    "kind": "Skill",
+    "name": "Brawling",
+    "description": "Raises your unarmed attack, from 10 at 0 skill to 16 at 100, and your accuracy and evasion when fighting bare-handed. Unarmed blows deal bashing damage."
+  },
+  {
+    "kind": "Skill",
+    "name": "Carpentry",
+    "description": "Turns wood into boards and crafts bows, arrows, shields, furniture, containers, lighting, fences, instruments, garden beds and siege tools; at 75, crafting tables. Ash and Blightwood need more skill but add durability and enchant capacity."
+  },
+  {
+    "kind": "Skill",
+    "name": "Channeling",
+    "description": "Increases your mana regeneration, with an extra 10% at 100. Light armor halves the bonus and heavy armor nearly cancels it. Raised by casting beneficial spells from a spellbook."
+  },
+  {
+    "kind": "Skill",
+    "name": "Conjuration",
+    "description": "Binds summoned entities to the battlefield. Higher Conjuration improves the success of calling temporary allies."
+  },
+  {
+    "kind": "Skill",
+    "name": "Cooking",
+    "description": "Cooks meat, fish and produce in a pot near a fire, into snacks, meals and banquets. Eating one raises your maximum health, stamina, mana or carrying capacity for 15 minutes. Meals need 30 to 55 skill, banquets 85, and delicacies such as pies and steaks 55 to 100."
+  },
+  {
+    "kind": "Skill",
+    "name": "Enchanting",
+    "description": "Applies essences to crafted weapons, armor and shields at an enchanting table. The item's material sets how much it can hold, and each enchantment makes the next harder. A failure may lose the essence. At 90, 95 and 100, enchantments roll stronger."
+  },
+  {
+    "kind": "Skill",
+    "name": "Entertainment",
+    "description": "The performing half of songs and riddles. With Musicianship it decides whether each one succeeds, and it sets their strength: full at 100 skill, half at 50. Needs a songbook."
+  },
+  {
+    "kind": "Skill",
+    "name": "Evocation",
+    "description": "Shapes raw elemental force into destructive spells. Higher Evocation improves cast success and supports stronger elemental magic."
+  },
+  {
+    "kind": "Skill",
+    "name": "Fabrication",
+    "description": "Weaves cloth, tans leather, and sews clothing, cloth and leather armor, mage robes, saddles, saddlebags and pouches. Quilted, silk, beast and vile materials need more skill but add durability and enchant capacity."
+  },
+  {
+    "kind": "Skill",
+    "name": "Fishing",
+    "description": "Catches fish with a rod, from Barrel Fish (difficulty 5) up to Razor-Fish (85); schools are easier to fish. Casts can also bring up sunken-treasure maps, with better maps at 20, 40, 60, 70 and 90."
+  },
+  {
+    "kind": "Skill",
+    "name": "Forensic Evaluation",
+    "description": "Use clues to determine the perpetrator of a crime."
+  },
+  {
+    "kind": "Skill",
+    "name": "Gem Forging",
+    "description": "Finds gems while mining, refines and upgrades them, and crafts and repairs jewelry. Higher skill improves the chance to find a gem; richer ore deposits yield better gem grades. Jewelry can use Copper, Silver, Gold, or Platinum; the metal raises its gem bonus by 0%, 1%, 2.5%, or 5%."
+  },
+  {
+    "kind": "Skill",
+    "name": "Healing",
+    "description": "Increases how much your bandages heal, together with Vigor (Animal Lore on pets); other players receive half. At 60, bandages also cure poison. At 80, with 80 Vigor or Animal Lore, you can bandage fallen players and pets back to life."
+  },
+  {
+    "kind": "Skill",
+    "name": "Hiding",
+    "description": "Hides you from sight when nothing hostile within 8 units can see you; your chance equals your skill. Hiding dismounts you and slows you. Players right beside you and trackers can still spot you, and staying hidden over 5 minutes leaves traces."
+  },
+  {
+    "kind": "Skill",
+    "name": "Inscription",
+    "description": "Crafts spell scrolls, spellbooks, runebooks, and attuned staves and wands; the strongest need 75 to 90 skill. Also adds spell Power equal to a tenth of your skill when that beats your Magic Affinity bonus."
+  },
+  {
+    "kind": "Skill",
+    "name": "Lancing",
+    "description": "Improves your accuracy with polearms (spears, warforks, voulges, halberds and scythes), and your evasion while wielding them. Polearms deal piercing damage, which hits light armor harder."
+  },
+  {
+    "kind": "Skill",
+    "name": "Lockpicking",
+    "description": "Opens locked chests, coffins and treasure with a lockpick, and disarms pressure-plate traps for 5 minutes. You have a chance from 25 below a lock's difficulty and always succeed 25 above it. Doors can't be picked."
+  },
+  {
+    "kind": "Skill",
+    "name": "Lumberjack",
+    "description": "Chops wood with a hatchet. Higher skill improves your success and your chance of a double yield. Ash can be cut at 48 skill and Blightwood at 78."
+  },
+  {
+    "kind": "Skill",
+    "name": "Magery",
+    "description": "A general-purpose magical discipline with elemental attacks, protection, support, healing, and travel. Higher Magery improves cast success across this broad range of spells."
+  },
+  {
+    "kind": "Skill",
+    "name": "Magic Affinity",
+    "description": "Raises your spell Power by up to 25 at 100, increasing the damage your spells deal. It doesn't affect healing or Sorcery, and doesn't stack with Inscription's bonus: the higher one counts."
+  },
+  {
+    "kind": "Skill",
+    "name": "Magical Attunement",
+    "description": "Adds spell Power while you wield an attuned staff or wand: your skill divided by its attunement rating, up to +4 with wands and +8 with the best staves at 100. Raised by casting from a spellbook with one equipped."
+  },
+  {
+    "kind": "Skill",
+    "name": "Marksmanship",
+    "description": "Retired. This skill has no effect."
+  },
+  {
+    "kind": "Skill",
+    "name": "Martial Prowess",
+    "description": "Sets the success chance of Martial abilities, and adds up to +100% of your weapon's base attack against monsters (a quarter against players and their pets, none for bows). It trains only by fighting monsters."
+  },
+  {
+    "kind": "Skill",
+    "name": "Mining",
+    "description": "Mines stone and ore with a pick. Higher skill improves your success and your chance of a double yield. Copper needs over 15 skill, gold 30, cobalt 40 and obsidian 60."
+  },
+  {
+    "kind": "Skill",
+    "name": "Musicianship",
+    "description": "Your skill with an instrument. It decides whether you play well enough to calm or provoke creatures and, with Entertainment, whether songs and riddles succeed. Playing near a hearth inspires listeners' stats and skill gains: 2%, rising to 5% at 50 and 10% at 75."
+  },
+  {
+    "kind": "Skill",
+    "name": "Necromancy",
+    "description": "Commands the dead and channels grave-born magic. Higher skill improves the control and potency of Necromancy spells."
+  },
+  {
+    "kind": "Skill",
+    "name": "Piercing",
+    "description": "Improves your accuracy with daggers, kryss, poniards and hunting knives, and your evasion while wielding them. Piercing damage hits light armor harder."
+  },
+  {
+    "kind": "Skill",
+    "name": "Slashing",
+    "description": "Improves your accuracy with swords and axes, and your evasion while wielding them. Slashing damage hits cloth and unarmored foes harder, and heavy armor resists it."
+  },
+  {
+    "kind": "Skill",
+    "name": "Snooping",
+    "description": "While hidden, opens a nearby player's or pet's backpack so you can see and steal from it; your chance equals your skill. Targets are always warned at 50 skill or below, and less often above. Snooping innocents costs reputation."
+  },
+  {
+    "kind": "Skill",
+    "name": "Sorcery",
+    "description": "Powers wisp abilities while you wield a Monolith sorcery weapon or orb. Their damage grows with skill to full at 100, and new abilities unlock at 20, 30, 50, 80 and 90. Affects monsters only."
+  },
+  {
+    "kind": "Skill",
+    "name": "Spirit Speak",
+    "description": "Senses the hidden currents behind magic. Successful spells from every school can train Spirit Speak; at 100 skill, it reduces their mana costs by up to 25%."
+  },
+  {
+    "kind": "Skill",
+    "name": "Stealing",
+    "description": "While snooping a backpack, drag an item out to steal it. Your chance is half your skill, and you can lift up to a tenth of your skill in stones. Failure reveals you. Stealing from innocent players costs reputation and flags you."
+  },
+  {
+    "kind": "Skill",
+    "name": "Stealth",
+    "description": "Lets you move while hidden. Moving drains a 10-point stealth bar and standing still refills it; an empty bar reveals you. Each step risks a reveal, which grows less likely with skill."
+  },
+  {
+    "kind": "Skill",
+    "name": "Summoning",
+    "description": "Raises how many wisps you hold in combat (1, then 2 at 60, 3 at 90 and 4 at 100, up to your weapon's limit) and how long Sorcery summons last, up to double at 100."
+  },
+  {
+    "kind": "Skill",
+    "name": "Tracking",
+    "description": "Spots hidden players within 5 to 20 units, showing them to you for a few seconds, and marks hidden traps. Follows the footprints of fugitives On the Run and of players hidden over 5 minutes. Hiding and Stealth resist it."
+  },
+  {
+    "kind": "Skill",
+    "name": "Treasure Hunting",
+    "description": "Deciphers treasure maps and guides your shovel to the chest, which unlocks once its guardians fall. You can attempt a map from 25 below its difficulty (Tattered 10, Frayed 30, Fancy 50, Ornate 70, Devious 90), and more skill pinpoints the spot."
+  },
+  {
+    "kind": "Skill",
+    "name": "Verdancy",
+    "description": "Channels living nature through restorative magic, binding roots, and beast forms. Higher Verdancy strengthens spells and the capabilities granted by animal aspects."
+  },
+  {
+    "kind": "Skill",
+    "name": "Vigor",
+    "description": "Adds to the base attack of every weapon, bows and fists included, up to +100% at 100. Also raises how much your bandages heal people. At 80 Vigor and 80 Healing, bandages can bring fallen players back to life."
+  },
+  {
+    "kind": "Skill",
+    "name": "Warding",
+    "description": "Raises protective wards and counters hostile magic. Higher Warding improves cast success and supports advanced wards."
+  },
+  {
+    "kind": "Spell",
+    "name": "Animate Bones",
+    "description": "Consumes an eligible non-player corpse to raise a temporary physical DPS skeleton. Stronger creature grades create tougher variants that use more pet slots. Magical summons share a five-summon and five-slot limit."
+  },
+  {
+    "kind": "Spell",
+    "name": "Animate Flesh",
+    "description": "Consumes an eligible enemy corpse to raise a temporary tank zombie. Stronger creature grades create tougher zombies that use more pet slots. Magical summons share a five-summon and five-slot limit. Player and protected quest corpses are forbidden."
+  },
+  {
+    "kind": "Spell",
+    "name": "Arcane Light",
+    "description": "Conjures a floating arcane orb around you for five minutes."
+  },
+  {
+    "kind": "Spell",
+    "name": "Arcane Wellspring",
+    "description": "Restores 20% to 40% of your maximum mana, scaling with Magery. Has a 60-second cooldown."
+  },
+  {
+    "kind": "Spell",
+    "name": "Bound Aegis",
+    "description": "Raises the defense of your active magical summons for two minutes."
+  },
+  {
+    "kind": "Spell",
+    "name": "Briarstorm",
+    "description": "Unleashes a storm of thorns at a targeted location, damaging nearby foes over several seconds."
+  },
+  {
+    "kind": "Spell",
+    "name": "Call Ancient Treant",
+    "description": "Calls a five-slot, heavily armored treant to protect you for ten minutes. It grows stronger with your Verdancy and obeys your pet commands."
+  },
+  {
+    "kind": "Spell",
+    "name": "Call Sproutling",
+    "description": "Calls a small, one-slot sproutling to guard you for ten minutes. It grows stronger with your Verdancy and obeys your pet commands."
+  },
+  {
+    "kind": "Spell",
+    "name": "Charge Runebook",
+    "description": "Adds 5 recall charges to a runebook."
+  },
+  {
+    "kind": "Spell",
+    "name": "Cloak",
+    "description": "Cloaks the target with invisibility. Nearby enemies may continue to detect and pursue the target briefly after cloaking."
+  },
+  {
+    "kind": "Spell",
+    "name": "Conjure Rift Colossus",
+    "description": "Calls a formidable arcane guardian to defend you for ten minutes. It uses five pet slots and counts toward the shared five-summon limit."
+  },
+  {
+    "kind": "Spell",
+    "name": "Corpse Explosion",
+    "description": "Consumes a nearby eligible creature corpse and blasts hostile mobiles around it. Player and protected quest corpses cannot be used."
+  },
+  {
+    "kind": "Spell",
+    "name": "Corpse Harvest",
+    "description": "Draws vitality from a creature corpse you have the right to loot, restoring health and destroying the corpse and its contents. Player and protected quest corpses cannot be used."
+  },
+  {
+    "kind": "Spell",
+    "name": "Cure",
+    "description": "Cures the target of poison."
+  },
+  {
+    "kind": "Spell",
+    "name": "Earthquake",
+    "description": "Shakes the earth around the caster dealing damage."
+  },
+  {
+    "kind": "Spell",
+    "name": "Energy Bolt",
+    "description": "Shoots a bolt of ball lightning at your opponent."
+  },
+  {
+    "kind": "Spell",
+    "name": "Extract Spirit",
+    "description": "Consumes an eligible non-player corpse to bind its spirit as a temporary magic-casting ghost. Stronger creature grades yield more powerful spirits that use more pet slots. Magical summons share a five-summon and five-slot limit."
+  },
+  {
+    "kind": "Spell",
+    "name": "Fireball",
+    "description": "Shoots a flaming ball that does fire damage to the target on impact."
+  },
+  {
+    "kind": "Spell",
+    "name": "Gravebound Renewal",
+    "description": "Heals all of your injured Necromancy summons. Healing improves with Necromancy skill."
+  },
+  {
+    "kind": "Spell",
+    "name": "Graveglow",
+    "description": "Surrounds you with a spectral floating orb for five minutes."
+  },
+  {
+    "kind": "Spell",
+    "name": "Greater Heal",
+    "description": "Greatly heals the target instantly."
+  },
+  {
+    "kind": "Spell",
+    "name": "Heal",
+    "description": "Restores health to one ally through Warding magic."
+  },
+  {
+    "kind": "Spell",
+    "name": "Infuse",
+    "description": "Sacrifices up to 20% of casters max stamina in exchange for 25%-75% of that amount in mana."
+  },
+  {
+    "kind": "Spell",
+    "name": "Life Tap",
+    "description": "Sacrifices 10 health to restore up to 20 mana. Cannot reduce you below 1 health. 15-second cooldown."
+  },
+  {
+    "kind": "Spell",
+    "name": "Lightning",
+    "description": "Lightning strikes the target doing instant direct damage."
+  },
+  {
+    "kind": "Spell",
+    "name": "Mana Missile",
+    "description": "Shoots a arcane missile that does damages the target on impact."
+  },
+  {
+    "kind": "Spell",
+    "name": "Mark",
+    "description": "Marks a blank rune with your current location. Cannot be used in dungeons or houses."
+  },
+  {
+    "kind": "Spell",
+    "name": "Mass Cure",
+    "description": "Cures the caster and friendly living targets of poison within 10 units."
+  },
+  {
+    "kind": "Spell",
+    "name": "Mass Heal",
+    "description": "Heals the caster and friendly living targets within 10 units."
+  },
+  {
+    "kind": "Spell",
+    "name": "Mend the Bound",
+    "description": "Heals all of your injured Conjuration summons. Healing improves with Conjuration skill."
+  },
+  {
+    "kind": "Spell",
+    "name": "Meteor",
+    "description": "[$3306]"
+  },
+  {
+    "kind": "Spell",
+    "name": "Poison",
+    "description": "Poisons the target dealing damage over 21 seconds and reducing healing."
+  },
+  {
+    "kind": "Spell",
+    "name": "Portal",
+    "description": "Opens a portal to the location marked on a rune. Cannot be used in dungeons. Interrupted by any damage."
+  },
+  {
+    "kind": "Spell",
+    "name": "Rally the Bound",
+    "description": "Increases the attack speed of your active magical summons for two minutes."
+  },
+  {
+    "kind": "Spell",
+    "name": "Ray of Frost",
+    "description": "Damages the target and slows movement by 50% for 6 seconds. Against players, the second slow within the diminishing returns window lasts 2.5 seconds and the third is immune."
+  },
+  {
+    "kind": "Spell",
+    "name": "Reaper's Covenant",
+    "description": "Deals heavy grave-energy damage at the cost of 16 health, 25 stamina, and 48 mana. The sacrifice cannot kill you. Has a 20-second cooldown."
+  },
+  {
+    "kind": "Spell",
+    "name": "Recall",
+    "description": "Teleports you to the location marked on a rune. Cannot be used in dungeons. Interrupted by any damage."
+  },
+  {
+    "kind": "Spell",
+    "name": "Recall the Bound",
+    "description": "Calls your active Conjuration summons to safe positions beside you and restores their follow order."
+  },
+  {
+    "kind": "Spell",
+    "name": "Refresh",
+    "description": "Sacrifices up to 20% of casters max mana in exchange for 25%-75% of that amount in stamina."
+  },
+  {
+    "kind": "Spell",
+    "name": "Resurrection",
+    "description": "Restores a fallen ally to life through Warding magic."
+  },
+  {
+    "kind": "Spell",
+    "name": "Reveal",
+    "description": "Reveals all hidden objects within a 10 yard radius of the caster."
+  },
+  {
+    "kind": "Spell",
+    "name": "Rift Burst",
+    "description": "Detonates rift energy at a targeted location, damaging nearby enemies."
+  },
+  {
+    "kind": "Spell",
+    "name": "Rock Bombardment",
+    "description": "Launch a boulder towards the target that impacts after a delay."
+  },
+  {
+    "kind": "Spell",
+    "name": "Ruin",
+    "description": "Harm your opponent, dealing increased damage when closer to your target."
+  },
+  {
+    "kind": "Spell",
+    "name": "Sanctuary's Grace",
+    "description": "Surrounds one ally with restorative warding, healing them over 30 seconds. Healing improves with Warding skill."
+  },
+  {
+    "kind": "Spell",
+    "name": "Soul Transfusion",
+    "description": "Converts mana into a modest amount of health. Has a 30-second cooldown."
+  },
+  {
+    "kind": "Spell",
+    "name": "Summon Mount",
+    "description": "Instantly places your target onto a magically summoned mount. The mount will disappear when dismounted."
+  },
+  {
+    "kind": "Spell",
+    "name": "Summon Spirit Wolf",
+    "description": "Calls a three-slot spirit wolf to fight at your side for ten minutes. It grows stronger with your Verdancy and obeys your pet commands."
+  },
+  {
+    "kind": "Spell",
+    "name": "Teleport",
+    "description": "Teleports to the target location."
+  },
+  {
+    "kind": "Spell",
+    "name": "Wall Of Fire",
+    "description": "Creates a wall of fire between 2 points."
+  },
+  {
+    "kind": "Spell",
+    "name": "Ward: Evil",
+    "description": "[$3306]"
+  },
+  {
+    "kind": "Spell",
+    "name": "Ward: Hidden",
+    "description": "[$3306]"
+  }
+]

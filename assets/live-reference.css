@@ -1,0 +1,19 @@
+.live-filters { display:flex; flex-wrap:wrap; gap:12px; margin:20px 0 12px; }
+.live-filters label, .filter-field { display:grid; gap:4px; font-size:14px; min-width:0; }
+.live-filters label:has(input) { flex:1 1 200px; }
+.live-filters input, .live-filters select {
+  max-width:100%; min-height:42px; min-width:0; padding:7px 10px;
+  border:1px solid var(--line); border-radius:8px; background:var(--bg); color:var(--text); font:inherit;
+}
+#live-entries .card h3 { margin:3px 0 8px; }
+.live-kind-label { color:var(--muted); font-size:13px; }
+.map-controls { display:flex; flex-wrap:wrap; align-items:end; gap:8px; }
+.map-controls .live-filters { margin:0 10px 0 0; }
+.map-controls button { padding:8px 12px; cursor:pointer; }
+.map-viewport {
+  margin:12px 0 8px; overflow:hidden; display:grid; place-items:center;
+  background:#101910; border:1px solid var(--line); border-radius:10px;
+}
+.map-viewport img { display:block; width:100%; height:min(57vh,480px); object-fit:contain; user-select:none; }
+.map-viewport[data-zoomed=true] { cursor:grab; touch-action:none; }
+.map-viewport[data-zoomed=true]:active { cursor:grabbing; }
