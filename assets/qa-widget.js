@@ -4,13 +4,24 @@ const QA_ENDPOINT = "https://localai1.tail602141.ts.net";
 if (QA_ENDPOINT) {
     const stylesheet = document.createElement("link");
     stylesheet.rel = "stylesheet";
-    stylesheet.href = new URL("qa-widget.css", document.currentScript.src).href;
+    stylesheet.href = new URL("qa-widget.css?v=layout", document.currentScript.src).href;
     document.head.append(stylesheet);
   const attachAskNosivad = () => {
-    const panel = document.createElement("section");
+    const header = document.querySelector(".header-inner");
+    if (!header) return;
+    const launcher = document.createElement("button");
+    launcher.type = "button";
+    launcher.className = "wiki-qa-launch";
+    launcher.textContent = "Ask Nosivad";
+    launcher.setAttribute("aria-haspopup", "dialog");
+    header.append(launcher);
+    const panel = document.createElement("dialog");
     panel.className = "wiki-qa";
-    panel.innerHTML = '<h2>Ask Nosivad</h2><p>Answers use published player guides. For character or server issues, ask a moderator.</p><form><label for="wiki-qa-question">Gameplay question</label><input id="wiki-qa-question" maxlength="300" required><button>Ask</button></form><p class="wiki-qa-status" role="status"></p><div class="wiki-qa-answer"></div><ul class="wiki-qa-sources"></ul>';
-    document.querySelector("main")?.prepend(panel);
+    panel.setAttribute("aria-labelledby", "wiki-qa-title");
+    panel.innerHTML = '<div class="wiki-qa-heading"><h2 id="wiki-qa-title">Ask Nosivad</h2><button type="button" class="wiki-qa-close" aria-label="Close Ask Nosivad">×</button></div><p>Ask about gameplay or shard rules.</p><form><label for="wiki-qa-question">Gameplay question</label><input id="wiki-qa-question" maxlength="300" required autofocus><button>Ask</button></form><p class="wiki-qa-status" role="status"></p><div class="wiki-qa-answer" aria-live="polite"></div><ul class="wiki-qa-sources"></ul>';
+    document.body.append(panel);
+    launcher.addEventListener("click", () => panel.showModal());
+    panel.querySelector(".wiki-qa-close").addEventListener("click", () => panel.close());
     const form = panel.querySelector("form");
     const input = panel.querySelector("input");
     const status = panel.querySelector(".wiki-qa-status");
