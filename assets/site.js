@@ -83,3 +83,9 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   setupSearch();
 });
+
+(() => {
+  const widget = document.createElement("script");
+  widget.src = new URL("qa-widget.js", document.currentScript.src).href;
+  document.head.append(widget);
+})();

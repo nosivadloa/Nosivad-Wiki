@@ -1,0 +1,7 @@
+.wiki-qa { margin: 1.5rem 0; padding: 1.25rem; border: 1px solid currentColor; border-radius: .5rem; }
+.wiki-qa form { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.wiki-qa input { flex: 1 1 16rem; min-width: 0; padding: .6rem; }
+.wiki-qa button { padding: .6rem 1rem; cursor: pointer; }
+.wiki-qa button:disabled { cursor: wait; opacity: .6; }
+.wiki-qa-answer { white-space: pre-wrap; }
+.wiki-qa-sources { margin-bottom: 0; }
