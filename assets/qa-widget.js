@@ -32,7 +32,7 @@ if (QA_ENDPOINT) {
       const question = input.value.trim();
       if (question.length < 3 || question.length > 300) return;
       form.querySelector("button").disabled = true;
-      status.textContent = "Checking published guides…";
+      status.textContent = "Checking guides and gameplay rules…";
       answer.replaceChildren();
       sources.replaceChildren();
       const controller = new AbortController();
