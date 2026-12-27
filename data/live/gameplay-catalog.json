@@ -3873,5 +3873,15 @@
     "kind": "Spell",
     "name": "Ward: Hidden",
     "description": "[$3306]"
+  },
+  {
+    "kind": "Item",
+    "name": "Rune of Wisp Preserving",
+    "description": "Weapon essence, 1.0.10.0. Chance for a Sorcery ability to consume no wisps. Damaged 1–2%, Standard 2–8%, Pristine 3–12%. Standard and Pristine available from Essence Converters."
+  },
+  {
+    "kind": "Item",
+    "name": "Rune of Empowered Summons",
+    "description": "Weapon essence, 1.0.10.0. Chance for a Wisp Chaser or Construct to gain 50% health and 25% attack when summoned. Damaged 1–5%, Standard 2–8%, Pristine 3–15%. Standard and Pristine available from Essence Converters."
   }
 ]
