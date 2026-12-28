@@ -22,7 +22,7 @@ const pages = [
   ["renown-bards.html", "Renown and Bards", "Regional standing and music"],
   ["player-marketplace.html", "Player Marketplace", "Regional buy and sell orders"],
   ["reference.html", "Commands and Quick Reference", "Player commands, lootsettings, fastloot, report, decorate, upgradeartifact"],
-  ["recent-updates.html", "Recent Changes", "December 26 release, 1.0.9.0, 1.0.10.0, player-facing changes that are live"],
+  ["recent-updates.html", "Recent Changes", "December 28 release, 1.0.11.0, 1.0.9.0, 1.0.10.0, player-facing changes that are live"],
   ["roadmap.html", "Roadmap", "Broad development directions"],
   ["game-reference.html", "Game Reference Library", "Skills, spells, abilities, recipes, creatures, items, quests, maps"],
   ["skills-reference.html","All Skills","47 skills with effects and primary stats"],
